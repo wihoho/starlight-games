@@ -1,0 +1,23 @@
+{
+  "name": "Auto Battler RPG: Stitchlings",
+  "short_name": "Auto Battler RPG: Stitch",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#9C6E96",
+  "theme_color": "#9C6E96",
+  "description": "Free auto battler RPG: no ads, no gems, no timers. Draft plushies, stitch seams.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
