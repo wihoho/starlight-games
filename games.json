@@ -1,5 +1,16 @@
 [
   {
+    "slug": "sum-lantern",
+    "title": "Kakuro Puzzle: Tide Gauge",
+    "tagline": "Cozy kakuro where every sum is a rising tide tube. Free, no ads, no timers, no lives.",
+    "url": "https://wihoho.github.io/starlight-games/sum-lantern/",
+    "play_url": "https://play.google.com/store/apps/details?id=com.wihoho.kakuro_puzzle_tide_gauge",
+    "itch_url": "",
+    "has_cover": true,
+    "has_icon": true,
+    "updated_at": 1797421196
+  },
+  {
     "slug": "auto-battler-rpg",
     "title": "Auto Battler RPG: Stitchling Squad",
     "tagline": "Cozy plushie auto battler: same-color neighbors stitch and echo skills. Free, no ads, no gems, no timers.",
