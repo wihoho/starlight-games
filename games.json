@@ -1,5 +1,16 @@
 [
   {
+    "slug": "monster-tamer",
+    "title": "Monster Tamer: Mossy Meadows",
+    "tagline": "Cozy monster tamer where taming is a recipe, not luck. Free, no ads, no timers, plays in browser.",
+    "url": "https://wihoho.github.io/starlight-games/monster-tamer/",
+    "play_url": "https://play.google.com/store/apps/details?id=com.wihoho.monster_tamer_mossy_meadows",
+    "itch_url": "",
+    "has_cover": true,
+    "has_icon": true,
+    "updated_at": 1797486364
+  },
+  {
     "slug": "terrarium-games",
     "title": "Dewglass: Terrarium Games",
     "tagline": "Cozy terrarium games with a microclimate lens. Free, no ads, no timers, autosaves every move.",

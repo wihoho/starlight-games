@@ -1,0 +1,23 @@
+{
+  "name": "Monster Tamer: Mossy Meadows",
+  "short_name": "Monster Tamer: Mossy Mea",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#CFE3B4",
+  "theme_color": "#CFE3B4",
+  "description": "Cozy monster tamer RPG. Never crashes, plays offline, autosaves. No ads, no timers.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
