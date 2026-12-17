@@ -1,5 +1,16 @@
 [
   {
+    "slug": "idle-cafe",
+    "title": "Idle Cafe: Cocoa Peak",
+    "tagline": "Pair dishes on a chalkboard for x2/x3 income in a cozy snowy lodge. Free, no ads, no timers.",
+    "url": "https://wihoho.github.io/starlight-games/idle-cafe/",
+    "play_url": "https://play.google.com/store/apps/details?id=com.wihoho.idle_cafe_cocoa_peak",
+    "itch_url": "",
+    "has_cover": true,
+    "has_icon": true,
+    "updated_at": 1797479735
+  },
+  {
     "slug": "sum-lantern",
     "title": "Kakuro Puzzle: Tide Gauge",
     "tagline": "Cozy kakuro where every sum is a rising tide tube. Free, no ads, no timers, no lives.",
